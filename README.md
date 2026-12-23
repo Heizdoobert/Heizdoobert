@@ -33,6 +33,6 @@
 </p>
 
 <p align="center">
-  <sub>🌾 Each tile is one day from the last 26 weeks: the more I contribute, the bigger the crop. A GitHub Action regrows the farm daily, and the season follows the calendar.<br />
+  <sub>🌾 Each tile is one day from the last 26 weeks: the more I contribute, the bigger the crop. A GitHub Action regrows the farm every 3 hours, and the season follows the calendar.<br />
   Original pixel art inspired by Stardew Valley, not affiliated with it. Skill icons from <a href="https://skillicons.dev">skillicons.dev</a>.</sub>
 </p>

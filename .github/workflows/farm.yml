@@ -2,7 +2,7 @@ name: Grow the farm
 
 on:
   schedule:
-    - cron: "10 0 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -24,7 +24,7 @@ jobs:
       - run: python3 scripts/farm.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Commit the new day
+      - name: Commit new growth
         run: |
           git add assets
           git diff --cached --quiet && exit 0

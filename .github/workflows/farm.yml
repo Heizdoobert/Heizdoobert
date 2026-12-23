@@ -1,0 +1,35 @@
+name: Grow the farm
+
+on:
+  schedule:
+    - cron: "10 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/farm.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: farm
+
+jobs:
+  grow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/farm.py --check
+      - run: python3 scripts/farm.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit the new day
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: grow the farm"
+          git pull --rebase
+          git push

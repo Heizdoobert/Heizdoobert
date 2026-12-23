@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 164" width="840" height="492" shape-rendering="crispEdges" role="img" aria-label="Animated pixel-art farm in winter. 2,730 GitHub contributions in the last year, current streak 3 days. Each crop is one day of contributions."><title>Animated pixel-art farm in winter. 2,730 GitHub contributions in the last year, current streak 3 days. Each crop is one day of contributions.</title><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 164" width="840" height="492" shape-rendering="crispEdges" role="img" aria-label="Animated pixel-art farm in winter. 2,730 GitHub contributions in the last year, current  streak 3 days. Each crop is one day of contributions."><title>Animated pixel-art farm in winter. 2,730 GitHub contributions in the last year, current streak 3 days. Each crop is one day of contributions.</title><style>
 .night{opacity:0;animation:night 60s linear infinite}
 @keyframes night{0%,45%{opacity:0}58%,86%{opacity:var(--o)}98%,100%{opacity:0}}
 .sun{animation:sun 60s linear infinite}@keyframes sun{0%,42%{transform:none}56%,88%{transform:translateY(60px)}100%{transform:none}}
